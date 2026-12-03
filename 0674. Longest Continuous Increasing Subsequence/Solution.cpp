@@ -15,11 +15,11 @@ public:
             if(nums[i] > nums[i-1])
             {
                 currentSub++;
-                maxSub = max(maxSub, currentSub);
             }
             else{
                 currentSub = 1;
             }
+            maxSub = max(maxSub, currentSub);
         }
         return maxSub;
     }
